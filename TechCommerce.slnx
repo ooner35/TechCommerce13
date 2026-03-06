@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="TechCommerce.Api/TechCommerce.Api.csproj" />
+  <Project Path="TechCommerce.Application/TechCommerce.Application.csproj" />
+  <Project Path="TechCommerce.Domain/TechCommerce.Domain.csproj" />
+  <Project Path="TechCommerce.Persistence/TechCommerce.Persistence.csproj" />
+</Solution>
