@@ -7,11 +7,14 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Folder Include="Common\" />
-    <Folder Include="Contracts\" />
-    <Folder Include="Dtos\" />
-    <Folder Include="Features\" />
-    <Folder Include="Validators\" />
+    <PackageReference Include="FluentValidation" Version="12.1.1" />
+    <PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="12.1.1" />
+    <PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="8.16.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\TechCommerce.Domain\TechCommerce.Domain.csproj" />
+    <ProjectReference Include="..\TechCommerce.Persistence\TechCommerce.Persistence.csproj" />
   </ItemGroup>
 
 </Project>
